@@ -1,6 +1,6 @@
 {
  "username": "NOMINJIN3",
- "total": 1028,
+ "total": 1030,
  "weeks": [
   [
    {
@@ -2306,6 +2306,12 @@
    {
     "date": "2026-12-22",
     "weekday": 2,
+    "count": 2,
+    "level": 1
+   },
+   {
+    "date": "2026-12-23",
+    "weekday": 3,
     "count": 0,
     "level": 0
    }
