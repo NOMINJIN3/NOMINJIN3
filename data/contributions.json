@@ -1,6 +1,6 @@
 {
  "username": "NOMINJIN3",
- "total": 1030,
+ "total": 1028,
  "weeks": [
   [
    {
@@ -1080,7 +1080,7 @@
    {
     "date": "2026-06-10",
     "weekday": 3,
-    "count": 11,
+    "count": 8,
     "level": 1
    },
    {
@@ -1326,8 +1326,8 @@
    {
     "date": "2026-07-19",
     "weekday": 0,
-    "count": 1,
-    "level": 1
+    "count": 0,
+    "level": 0
    },
    {
     "date": "2026-07-20",
@@ -1470,7 +1470,7 @@
    {
     "date": "2026-08-11",
     "weekday": 2,
-    "count": 10,
+    "count": 9,
     "level": 1
    },
    {
@@ -1772,7 +1772,7 @@
    {
     "date": "2026-09-28",
     "weekday": 1,
-    "count": 13,
+    "count": 18,
     "level": 1
    },
    {
@@ -1828,14 +1828,14 @@
    {
     "date": "2026-10-07",
     "weekday": 3,
-    "count": 3,
-    "level": 1
+    "count": 0,
+    "level": 0
    },
    {
     "date": "2026-10-08",
     "weekday": 4,
-    "count": 1,
-    "level": 1
+    "count": 0,
+    "level": 0
    },
    {
     "date": "2026-10-09",
@@ -2324,6 +2324,12 @@
    {
     "date": "2026-12-25",
     "weekday": 5,
+    "count": 2,
+    "level": 1
+   },
+   {
+    "date": "2026-12-26",
+    "weekday": 6,
     "count": 0,
     "level": 0
    }
