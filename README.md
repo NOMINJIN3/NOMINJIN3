@@ -16,9 +16,8 @@
 
 [![Technology Advisory](https://img.shields.io/badge/nominjin.io-Portfolio-0d1117?style=for-the-badge&logo=MIT&&logoColor=white)](https://www.nominjin.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nominjin)
-[![X](https://img.shields.io/badge/@nomin1433-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nomin1433)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nomin3_jin)
-[![Live Terminal](https://img.shields.io/badge/⚡_Live_Terminal](https://nominjin3.github.io)
+[![Live Terminal](https://img.shields.io/badge/⚡_Live_Terminal-nominjin3.github.io-22d3ee?style=for-the-badge&logo=gnometerminal&logoColor=black)](https://nominjin3.github.io)
 <br>
 ---
 
