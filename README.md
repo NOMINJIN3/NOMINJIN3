@@ -9,16 +9,6 @@
 <img src="./profile.svg" width="860" alt="Nominjin's ASCII portrait and GitHub status — auto-refreshed daily" />
 <br>
 <br>
-<br>
-
-<h3><code>nominjin@github ~ $ ./links.sh</code></h3>
-<p><b>Information Technology · Agentic Tools Developer · Cyber Security</b></p>
-
-[![Technology Advisory](https://img.shields.io/badge/nominjin.io-Portfolio-0d1117?style=for-the-badge&logo=MIT&&logoColor=white)](https://www.nominjin.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nominjin)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nomin3_jin)
-[![Live Terminal](https://img.shields.io/badge/⚡_LIVE_TERMINAL-555555?style=for-the-badge&logo=gnometerminal&logoColor=black)](https://nominjin3.github.io)
-<br>
 --
 
 <div align="center">
