@@ -22,38 +22,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOMINJIN3)
 <br>
 ---
-<br>
-<h3><code>Favorite Tech</code></h3>
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Py" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg?raw=true" title="HTML5" alt="html" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg?raw=true" title="JavaScript" alt="javascript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg?raw=true" title="TypeScript" alt="typescript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg?raw=true" title="Flutter" alt="flutter" width="40" height="40"/>&nbsp;
 
-  <div>
-    
----
-<br>
-<h3><code>Github Streak</code></h3>
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=NOMINJIN3&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-</div>
-<br>
-<br>
-<img src="./contribution-graph.svg" width="860" alt="Nomi's contribution graph — last 31 days, auto-refreshed daily" />
-<br>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NOMINJIN3/NOMINJIN3/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NOMINJIN3/NOMINJIN3/output/github-snake.svg" />
-  <img alt="Nomi's contribution snake" width="860" src="https://raw.githubusercontent.com/NOMINJIN3/NOMINJIN3/output/github-snake-dark.svg" />
-</picture>
-<br>
-<br>
-
----
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=NOMINJIN3&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS&abbreviated=false" alt="Profile views"/>
