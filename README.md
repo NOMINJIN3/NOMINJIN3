@@ -9,7 +9,6 @@
 <img src="./profile.svg" width="860" alt="Nominjin's ASCII portrait and GitHub status — auto-refreshed daily" />
 <br>
 <br>
---
 
 <div align="center">
 
